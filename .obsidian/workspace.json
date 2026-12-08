@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "56340cad036c6e53",
+        "id": "ed561bfd2574e7f0",
         "type": "tabs",
         "children": [
           {
-            "id": "3616f8937d6250dc",
+            "id": "2c4708d93338c87c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "接口与协议/AXI4-Full通用内存DMA设计总结.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "AXI4-Full通用内存DMA设计总结"
             }
           }
         ]
@@ -165,13 +169,23 @@
               "icon": "lucide-list",
               "title": "大纲"
             }
+          },
+          {
+            "id": "a39874b0292767da",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -185,8 +199,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3616f8937d6250dc",
+  "active": "2c4708d93338c87c",
   "lastOpenFiles": [
+    "接口与协议/JESD204参数.md",
+    "接口与协议/AXI4-Full通用内存DMA设计总结.md",
+    "MOC-总索引.md",
+    "时序与CDC/MOC-时序与CDC.md",
+    "接口与协议/MOC-接口与协议.md",
+    "工具链与流程/MOC-工具链与流程.md",
+    "仿真与验证/MOC-仿真与验证.md",
+    "RTL设计/MOC-RTL设计.md",
+    "SKILL.md",
     "JESD204协议/JESD204参数.md",
     "JESD204协议/Spec/JESD204参数.md",
     "JESD204协议/Spec",
