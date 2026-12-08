@@ -1,5 +1,5 @@
 NVMe读写按下图发送流程进行读写Admin命令：
-![[Pasted image 20261029213325.png]]
+![[NVMe读写流程.png]]
 NVMe Admin命令发送流程：
 1、NVMe寄存器初始化完毕后Rdy信号拉高后，就进入到发送Admin命令阶段：
 - 主机应通过发送 **Identify** 命令，获取 Controller 的数据结构（Controller Data Structure），来确定控制器的配置信息；
